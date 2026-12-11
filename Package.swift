@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperBiometric",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.1/HyperBiometric.zip",
-            checksum: "59b585bb3a18d2cbf23588ab5fd63dc09a1ed1dd2f704797c28931dee52f01a1"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.2/HyperBiometric.zip",
+            checksum: "bca901c8e2a8d79b7c42c26aa8ebe79b36b572cb3a396fe5620bcba7beb3f57b"
         )
     ]
 )
